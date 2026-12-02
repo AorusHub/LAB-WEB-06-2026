@@ -24,7 +24,7 @@ export default async function DetailBukuPage({ params }) {
       >
         ← Kembali ke katalog
       </Link>
-      <div className="mt-8 rounded-3xl border border-stone-200 bg-white p-7 shadow-sm sm:p-10">
+      <div className="mt-8 rounded-3xl border border-stone-200in bg-white p-7 shadow-sm sm:p-10">
         <span className="rounded-full bg-amber-100 px-3 py-1 text-sm font-semibold text-amber-900">
           {buku.kategori}
         </span>
